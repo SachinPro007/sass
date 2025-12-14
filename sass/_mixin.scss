@@ -1,0 +1,14 @@
+
+@mixin flexprop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+@mixin textprop($para1, $para2) {
+  color: $text-color;
+  font-size: 5rem + 5rem;
+  letter-spacing: $para1;
+  text-transform: $para2;
+}

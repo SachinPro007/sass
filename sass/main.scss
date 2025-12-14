@@ -1,0 +1,56 @@
+/* 
+  1. operators
+  2. variables 
+  3. nesting
+  4. mixin
+  5. parameter
+  5. partials
+*/
+
+@import "var";
+@import "mixin";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+html {
+  font-size: 55.8%;
+}
+
+.main_header {
+  @include flexprop();
+  width: 100vw;
+  height: 100vh;
+  background-color: $bg-color;
+
+  h1 {
+    @include textprop(1.5rem, capitalize);
+    &:hover {
+      color: blueviolet;
+    }
+
+    &::before {
+      content: "My name is ";
+    }
+
+    &::after {
+      content: " Sehrawat";
+    }
+  }
+
+  p {
+    @include textprop(0.2rem, lowercase);
+    &:hover {
+      color: maroon;
+    }
+  }
+}
+
+h1 {
+  color: red;
+}

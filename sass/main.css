@@ -1,0 +1,55 @@
+/* 
+  1. operators
+  2. variables 
+  3. nesting
+  4. mixin
+  5. parameter
+  5. partials
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 55.8%;
+}
+
+.main_header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  background-color: blue;
+}
+.main_header h1 {
+  color: white;
+  font-size: 10rem;
+  letter-spacing: 1.5rem;
+  text-transform: capitalize;
+}
+.main_header h1:hover {
+  color: blueviolet;
+}
+.main_header h1::before {
+  content: "My name is ";
+}
+.main_header h1::after {
+  content: " Sehrawat";
+}
+.main_header p {
+  color: white;
+  font-size: 10rem;
+  letter-spacing: 0.2rem;
+  text-transform: lowercase;
+}
+.main_header p:hover {
+  color: maroon;
+}
+
+h1 {
+  color: red;
+}/*# sourceMappingURL=main.css.map */
